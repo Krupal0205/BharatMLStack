@@ -153,6 +153,8 @@ def setup_grpc_environment() -> bool:
 if __name__ == "__main__":
     import argparse
     
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(description="Generate gRPC stubs for BharatML Stack")
     parser.add_argument(
         "--proto-dir", 
